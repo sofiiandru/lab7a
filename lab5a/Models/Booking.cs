@@ -12,7 +12,11 @@ namespace lab5a.Models
         ByHour
     }
     internal class Booking
+
     {
+        public int Id { get; set; }
+        public int UserId { get; set; }
+        public GuestInfo Guest { get; set; }
         public HotelAsset Asset { get; }
         public BookingMode Mode { get; }
         public DateOnly StartDate { get; }
